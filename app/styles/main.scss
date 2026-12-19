@@ -1,0 +1,664 @@
+// -----------------------------------------------------------------------------
+//  Preis-Dashboard -- dunkles "Alpine Premium"-Theme.
+//  Palette und Radien sind hier zentral definiert; die Charts greifen ueber
+//  app/logic/charts.R auf dieselben Farbwerte zu.
+// -----------------------------------------------------------------------------
+
+$bg:          #0e1116;
+$bg-soft:     #11161d;
+$surface:     #12171e;
+$surface-2:   #161c25;
+$line:        #1e2630;
+$line-soft:   #19212a;
+$text:        #e6edf3;
+$muted:       #8b98a9;
+$gold:        #e0b15a;
+$teal:        #4cc9b0;
+$blue:        #7aa2f7;
+$red:         #f7768e;
+$radius:      14px;
+$radius-sm:   9px;
+
+@mixin card-surface {
+  background: linear-gradient(180deg, $surface-2 0%, $surface 100%);
+  border: 1px solid $line;
+  border-radius: $radius;
+}
+
+// -- Grundlayout --------------------------------------------------------------
+
+body {
+  background:
+    radial-gradient(1100px 520px at 12% -8%, rgba(224, 177, 90, 0.10), transparent 60%),
+    radial-gradient(900px 480px at 88% 0%, rgba(76, 201, 176, 0.07), transparent 55%),
+    $bg;
+  background-attachment: fixed;
+  color: $text;
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(224, 177, 90, 0.28);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #232c37;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+// -- Anmeldemaske -------------------------------------------------------------
+
+.login-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+.login-card {
+  @include card-surface;
+  width: 100%;
+  max-width: 380px;
+  padding: 2.1rem 1.9rem 1.8rem;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+
+  .form-group,
+  .shiny-input-container {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 1rem;
+  }
+
+  .control-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: $muted;
+    margin-bottom: 0.4rem;
+  }
+}
+
+.login-mark {
+  color: $gold;
+  font-size: 2rem;
+  filter: drop-shadow(0 0 18px rgba(224, 177, 90, 0.45));
+  margin-bottom: 0.6rem;
+}
+
+.login-title {
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.login-sub {
+  font-size: 0.74rem;
+  color: $muted;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1.6rem;
+}
+
+.btn-login {
+  width: 100%;
+  background: linear-gradient(180deg, lighten($gold, 6%), $gold);
+  border: none;
+  color: $bg;
+  font-weight: 700;
+  border-radius: $radius-sm;
+  padding: 0.55rem 1rem;
+  box-shadow: 0 6px 18px rgba(224, 177, 90, 0.22);
+
+  &:hover,
+  &:focus {
+    background: linear-gradient(180deg, lighten($gold, 11%), lighten($gold, 3%));
+    color: $bg;
+  }
+}
+
+.login-error {
+  margin-top: 0.95rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: $radius-sm;
+  border: 1px solid rgba(247, 118, 142, 0.35);
+  background: rgba(247, 118, 142, 0.1);
+  color: $red;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  text-align: left;
+}
+
+// -- Navbar und Marke ---------------------------------------------------------
+
+.navbar {
+  background: rgba(17, 22, 29, 0.86) !important;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid $line;
+  padding-block: 0.35rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.brand__mark {
+  color: $gold;
+  font-size: 1.35rem;
+  filter: drop-shadow(0 0 12px rgba(224, 177, 90, 0.45));
+}
+
+.brand__name {
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+.brand__sub {
+  font-size: 0.72rem;
+  color: $muted;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.navbar .nav-link {
+  color: $muted !important;
+  font-size: 0.88rem;
+  font-weight: 500;
+  border-radius: $radius-sm;
+  padding: 0.4rem 0.75rem !important;
+  transition: color 0.15s ease, background 0.15s ease;
+
+  &:hover {
+    color: $text !important;
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  &.active {
+    color: $bg !important;
+    background: linear-gradient(180deg, lighten($gold, 6%), $gold);
+    box-shadow: 0 4px 14px rgba(224, 177, 90, 0.25);
+  }
+}
+
+// -- Sidebar ------------------------------------------------------------------
+
+.vk-sidebar {
+  background: rgba(17, 22, 29, 0.72) !important;
+  border-right: 1px solid $line !important;
+}
+
+.sidebar-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $muted;
+  margin-bottom: 0.35rem;
+}
+
+.vk-sidebar .control-label,
+.vk-sidebar label.control-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: $muted;
+  margin-bottom: 0.45rem;
+}
+
+.sidebar-note {
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: darken($muted, 8%);
+  border-left: 2px solid $line;
+  padding-left: 0.6rem;
+  margin-top: 0.2rem;
+
+  em {
+    color: $gold;
+    font-style: normal;
+  }
+}
+
+.sidebar-foot {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  border-top: 1px solid $line;
+  font-size: 0.75rem;
+  color: $muted;
+
+  strong {
+    color: $text;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+}
+
+// Jahre als Chips. Shiny rendert `<label class="checkbox-inline">` als
+// Container, deshalb wird das Label selbst zum Chip.
+.vk-sidebar .shiny-options-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.vk-sidebar .shiny-options-group {
+  .checkbox-inline,
+  .radio-inline,
+  .form-check {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    padding: 0.3rem 0.72rem;
+    min-height: 0;
+    border: 1px solid $line;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.02);
+    color: $muted;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s ease, border-color 0.15s ease,
+                color 0.15s ease;
+
+    input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+      pointer-events: none;
+    }
+
+    &:hover {
+      border-color: #2f3a47;
+      color: $text;
+    }
+
+    &:has(input:checked) {
+      background: rgba(224, 177, 90, 0.16);
+      border-color: rgba(224, 177, 90, 0.55);
+      color: $gold;
+    }
+  }
+}
+
+// Sammelposten-Schalter
+.vk-sidebar .form-group.checkbox,
+.vk-sidebar .checkbox {
+  margin: 0.4rem 0 0.7rem;
+
+  label {
+    font-size: 0.82rem;
+    color: $text;
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 500;
+  }
+}
+
+// -- Karten -------------------------------------------------------------------
+
+.card {
+  @include card-surface;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset,
+              0 12px 30px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: #26303c;
+  }
+}
+
+.card-header {
+  background: transparent !important;
+  border-bottom: 1px solid $line-soft !important;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.9rem 1.1rem 0.75rem !important;
+}
+
+.block-title {
+  font-size: 0.98rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  color: $text;
+}
+
+.block-sub {
+  font-size: 0.78rem;
+  color: $muted;
+  margin-top: 0.15rem;
+  max-width: 62ch;
+}
+
+.card-body {
+  padding: 1rem 1.1rem 1.1rem !important;
+}
+
+.card-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-left: auto;
+
+  .form-group,
+  .shiny-input-container {
+    margin: 0;
+  }
+
+  .control-label {
+    display: none;
+  }
+}
+
+// -- KPI-Kacheln --------------------------------------------------------------
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.kpi-row--slim {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-bottom: 1.1rem;
+}
+
+.kpi {
+  @include card-surface;
+  position: relative;
+  padding: 0.95rem 1.05rem 0.6rem;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, rgba(224, 177, 90, 0.85), transparent 75%);
+  }
+}
+
+.kpi__title {
+  font-size: 0.73rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: $muted;
+}
+
+.kpi__value {
+  font-size: 1.72rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-top: 0.3rem;
+  letter-spacing: -0.015em;
+}
+
+.kpi__foot {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.kpi__hint {
+  font-size: 0.76rem;
+  color: $muted;
+}
+
+.kpi__spark {
+  margin: 0.35rem -0.2rem -0.35rem;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 34px;
+  }
+}
+
+.delta {
+  font-size: 0.79rem;
+  font-weight: 700;
+  padding: 0.1rem 0.42rem;
+  border-radius: 6px;
+  white-space: nowrap;
+
+  &--up {
+    color: $teal;
+    background: rgba(76, 201, 176, 0.12);
+  }
+
+  &--down {
+    color: $red;
+    background: rgba(247, 118, 142, 0.12);
+  }
+
+  &--neutral {
+    color: $muted;
+    background: rgba(139, 152, 169, 0.12);
+  }
+}
+
+// -- Steuerelemente -----------------------------------------------------------
+
+// Radiobuttons in den Kartenkoepfen werden zum Segmented Control.
+.card-tools .shiny-input-radiogroup .shiny-options-group {
+  display: inline-flex;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid $line;
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+
+  .radio-inline,
+  .form-check {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    padding: 0.26rem 0.75rem;
+    min-height: 0;
+    border-radius: 999px;
+    color: $muted;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease;
+
+    input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+      pointer-events: none;
+    }
+
+    &:hover {
+      color: $text;
+    }
+
+    &:has(input:checked) {
+      background: rgba(224, 177, 90, 0.16);
+      color: $gold;
+    }
+  }
+}
+
+.form-control,
+.form-select,
+.selectize-input,
+.selectize-dropdown {
+  background-color: #12171e !important;
+  border-color: #232c37 !important;
+  color: $text !important;
+  border-radius: $radius-sm !important;
+  box-shadow: none !important;
+}
+
+.selectize-input.focus,
+.form-control:focus,
+.form-select:focus {
+  border-color: rgba(224, 177, 90, 0.6) !important;
+}
+
+.selectize-input > .item {
+  background: rgba(224, 177, 90, 0.14) !important;
+  border: 1px solid rgba(224, 177, 90, 0.35) !important;
+  border-radius: 6px !important;
+  color: $gold !important;
+  font-size: 0.8rem;
+}
+
+.selectize-dropdown .active {
+  background: rgba(224, 177, 90, 0.14) !important;
+  color: $gold !important;
+}
+
+.irs--shiny {
+  .irs-bar,
+  .irs-single,
+  .irs-handle > i:first-child {
+    background: $gold !important;
+    border-color: $gold !important;
+  }
+
+  .irs-single {
+    color: $bg !important;
+    font-weight: 700;
+  }
+
+  .irs-line {
+    background: $line !important;
+  }
+
+  .irs-min,
+  .irs-max,
+  .irs-grid-text {
+    color: $muted !important;
+    background: transparent !important;
+  }
+}
+
+.btn-dl {
+  background: rgba(224, 177, 90, 0.14);
+  border: 1px solid rgba(224, 177, 90, 0.4);
+  color: $gold;
+  font-size: 0.79rem;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.28rem 0.85rem;
+
+  &:hover {
+    background: rgba(224, 177, 90, 0.24);
+    color: $gold;
+  }
+}
+
+.arrow {
+  color: $muted;
+  font-size: 1rem;
+  padding-inline: 0.1rem;
+}
+
+.picker {
+  margin-bottom: 0.7rem;
+
+  .control-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: $muted;
+  }
+}
+
+// -- Methodenhinweis ----------------------------------------------------------
+
+.method {
+  margin-top: 0.9rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: $radius-sm;
+  border: 1px dashed $line;
+  background: rgba(255, 255, 255, 0.015);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: $muted;
+
+  strong {
+    color: $gold;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    margin-right: 0.35rem;
+  }
+
+  b {
+    color: $text;
+  }
+}
+
+// -- Tabellen -----------------------------------------------------------------
+
+.Reactable {
+  font-size: 0.83rem;
+}
+
+.rt-search {
+  margin-bottom: 0.75rem;
+}
+
+.rt-td-sticky,
+.rt-th-sticky {
+  background: $surface !important;
+}
+
+// -- Sonstiges ----------------------------------------------------------------
+
+.shiny-notification {
+  background: $surface-2;
+  border: 1px solid $line;
+  color: $text;
+  border-radius: $radius-sm;
+}
+
+.bslib-page-navbar > .container-fluid,
+.bslib-page-navbar > .container {
+  padding-top: 1rem;
+}
+
+.spark {
+  overflow: visible;
+}

@@ -1,0 +1,8 @@
+default:
+  rhino_log_level: !expr Sys.getenv("RHINO_LOG_LEVEL", "INFO")
+  rhino_log_file: !expr Sys.getenv("RHINO_LOG_FILE", NA)
+  # Verzeichnis mit den VkArtikel-Jahresexporten, relativ zum App-Root.
+  # Im Repository liegen synthetische Demodaten (tools/erzeuge_demodaten.R).
+  # Ueber die Umgebungsvariable VK_DATA_DIR ueberschreibbar, etwa um auf
+  # einen eigenen Exportordner zu zeigen.
+  data_dir: !expr Sys.getenv("VK_DATA_DIR", "app/data")

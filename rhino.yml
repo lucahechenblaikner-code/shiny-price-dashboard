@@ -1,0 +1,3 @@
+# Die Styles werden zur Laufzeit von bslib kompiliert (siehe app/main.R),
+# deshalb uebernimmt Rhino den Sass-Build nicht.
+sass: custom

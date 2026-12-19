@@ -1,0 +1,6 @@
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+renv/library/

@@ -1,0 +1,667 @@
+nr;bezeichnung;grp_a_nr;grp_a;mwst;menge;einzelpreis;gesamtpreis;summe
+101;Frittatensuppe;1;Vorspeisen & Suppen;10;258;4,1;1057,8;1057,8
+101;Frittatensuppe;1;Vorspeisen & Suppen;10;236;4,3;1014,8;1014,8
+101;Frittatensuppe;1;Vorspeisen & Suppen;10;230;4,2;966;966
+102;Leberknödelsuppe;1;Vorspeisen & Suppen;10;59;4,6;271,4;271,4
+102;Leberknödelsuppe;1;Vorspeisen & Suppen;10;44;4,5;198;198
+102;Leberknödelsuppe;1;Vorspeisen & Suppen;10;42;4,6;193,2;193,2
+102;Leberknödelsuppe;1;Vorspeisen & Suppen;10;41;4,7;192,7;192,7
+103;Rindsuppe mit Nudeln;1;Vorspeisen & Suppen;10;224;4,2;940,8;940,8
+104;Rindsuppe mit Ei;1;Vorspeisen & Suppen;10;88;4,5;396;396
+104;Rindsuppe mit Ei;1;Vorspeisen & Suppen;10;60;4,3;258;258
+105;Gulaschsuppe klein;1;Vorspeisen & Suppen;10;243;5,9;1433,7;1433,7
+106;Gulaschsuppe groß;1;Vorspeisen & Suppen;10;124;8,9;1103,6;1103,6
+107;Knoblauchcremesuppe;1;Vorspeisen & Suppen;10;17;5,2;88,4;88,4
+107;Knoblauchcremesuppe;1;Vorspeisen & Suppen;10;14;5,3;74,2;74,2
+107;Knoblauchcremesuppe;1;Vorspeisen & Suppen;10;13;5,1;66,3;66,3
+107;Knoblauchcremesuppe;1;Vorspeisen & Suppen;10;12;5;60;60
+107;Knoblauchcremesuppe;1;Vorspeisen & Suppen;10;10;5,4;54;54
+109;Tomatensuppe;1;Vorspeisen & Suppen;10;129;4,9;632,1;632,1
+110;Bärlauchsuppe;1;Vorspeisen & Suppen;10;157;5,2;816,4;816,4
+113;Käsesuppe;1;Vorspeisen & Suppen;10;203;5,2;1055,6;1055,6
+113;Käsesuppe;1;Vorspeisen & Suppen;10;193;5,6;1080,8;1080,8
+115;Rindfleischsalat;1;Vorspeisen & Suppen;10;37;9,4;347,8;347,8
+115;Rindfleischsalat;1;Vorspeisen & Suppen;10;23;9,9;227,7;227,7
+117;Carpaccio vom Rind;1;Vorspeisen & Suppen;10;729;12,9;9404,1;9404,1
+118;Räucherforelle;1;Vorspeisen & Suppen;10;59;11,5;678,5;678,5
+119;Speckplatte klein;1;Vorspeisen & Suppen;10;22;9,4;206,8;206,8
+119;Speckplatte klein;1;Vorspeisen & Suppen;10;18;9,4;169,2;169,2
+119;Speckplatte klein;1;Vorspeisen & Suppen;10;16;9,9;158,4;158,4
+120;Speckplatte groß;1;Vorspeisen & Suppen;10;87;15,9;1383,3;1383,3
+121;Käseteller;1;Vorspeisen & Suppen;10;75;10,9;817,5;817,5
+122;Bruschetta;1;Vorspeisen & Suppen;10;155;6,5;1007,5;1007,5
+123;Blattsalat klein;1;Vorspeisen & Suppen;10;116;4;464;464
+123;Blattsalat klein;1;Vorspeisen & Suppen;10;76;3,9;296,4;296,4
+123;Blattsalat klein;1;Vorspeisen & Suppen;10;71;3,8;269,8;269,8
+124;Blattsalat groß;1;Vorspeisen & Suppen;10;93;6,9;641,7;641,7
+201;Wiener Schnitzel vom Schwein;2;Hauptspeisen;10;280;15,4;4312;4312
+201;Wiener Schnitzel vom Schwein;2;Hauptspeisen;10;243;14,4;3499,2;3499,2
+202;Wiener Schnitzel vom Kalb;2;Hauptspeisen;10;16;23,4;374,4;374,4
+202;Wiener Schnitzel vom Kalb;2;Hauptspeisen;10;12;22,4;268,8;268,8
+203;Cordon Bleu;2;Hauptspeisen;10;179;17,4;3114,6;3114,6
+203;Cordon Bleu;2;Hauptspeisen;10;96;16,4;1574,4;1574,4
+204;Backhendl;2;Hauptspeisen;10;79;14,9;1177,1;1177,1
+204;Backhendl;2;Hauptspeisen;10;60;15,4;924;924
+204;Backhendl;2;Hauptspeisen;10;53;15,9;842,7;842,7
+204;Backhendl;2;Hauptspeisen;10;50;15,9;795;795
+205;Schweinsbraten;2;Hauptspeisen;10;260;13,9;3614;3614
+206;Zwiebelrostbraten;2;Hauptspeisen;10;93;21,5;1999,5;1999,5
+207;Rindsgulasch;2;Hauptspeisen;10;136;13,9;1890,4;1890,4
+207;Rindsgulasch;2;Hauptspeisen;10;132;14,9;1966,8;1966,8
+208;Tiroler Gröstl;2;Hauptspeisen;10;124;14,4;1785,6;1785,6
+208;Tiroler Gröstl;2;Hauptspeisen;10;69;13,4;924,6;924,6
+208;Tiroler Gröstl;2;Hauptspeisen;10;67;13,9;931,3;931,3
+209;Kaspressknödel;2;Hauptspeisen;10;46;11,9;547,4;547,4
+209;Kaspressknödel;2;Hauptspeisen;10;34;11,4;387,6;387,6
+210;Spinatknödel;2;Hauptspeisen;10;280;11,9;3332;3332
+211;Käsespätzle;2;Hauptspeisen;10;161;12,4;1996,4;1996,4
+211;Käsespätzle;2;Hauptspeisen;10;118;12,4;1463,2;1463,2
+211;Käsespätzle;2;Hauptspeisen;10;114;12,9;1470,6;1470,6
+211;Käsespätzle;2;Hauptspeisen;10;60;11,9;714;714
+212;Schlutzkrapfen;2;Hauptspeisen;10;37;12,9;477,3;477,3
+212;Schlutzkrapfen;2;Hauptspeisen;10;34;12,4;421,6;421,6
+212;Schlutzkrapfen;2;Hauptspeisen;10;32;13,4;428,8;428,8
+214;Forelle Müllerin;2;Hauptspeisen;10;51;17,9;912,9;912,9
+215;Saibling gebraten;2;Hauptspeisen;10;28;19,4;543,2;543,2
+215;Saibling gebraten;2;Hauptspeisen;10;18;19,9;358,2;358,2
+215;Saibling gebraten;2;Hauptspeisen;10;17;18,9;321,3;321,3
+217;Kalbsrahmbeuschel;2;Hauptspeisen;10;49;13,4;656,6;656,6
+217;Kalbsrahmbeuschel;2;Hauptspeisen;10;36;13,9;500,4;500,4
+217;Kalbsrahmbeuschel;2;Hauptspeisen;10;28;12,9;361,2;361,2
+217;Kalbsrahmbeuschel;2;Hauptspeisen;10;26;13,4;348,4;348,4
+217;Kalbsrahmbeuschel;2;Hauptspeisen;10;23;13,9;319,7;319,7
+218;Gebackener Emmentaler;2;Hauptspeisen;10;109;11,9;1297,1;1297,1
+219;Bratwurst mit Sauerkraut;2;Hauptspeisen;10;30;10,9;327;327
+219;Bratwurst mit Sauerkraut;2;Hauptspeisen;10;27;10,4;280,8;280,8
+219;Bratwurst mit Sauerkraut;2;Hauptspeisen;10;21;10,4;218,4;218,4
+219;Bratwurst mit Sauerkraut;2;Hauptspeisen;10;16;10,4;166,4;166,4
+220;Frankfurter mit Senf;2;Hauptspeisen;10;46;5,4;248,4;248,4
+220;Frankfurter mit Senf;2;Hauptspeisen;10;20;5;100;100
+221;Leberkäse mit Spiegelei;2;Hauptspeisen;10;48;10,4;499,2;499,2
+221;Leberkäse mit Spiegelei;2;Hauptspeisen;10;36;9,4;338,4;338,4
+221;Leberkäse mit Spiegelei;2;Hauptspeisen;10;28;9,9;277,2;277,2
+222;Schweinsmedaillons;2;Hauptspeisen;10;118;19,9;2348,2;2348,2
+223;Hirschragout;2;Hauptspeisen;10;68;19,5;1326;1326
+224;Rehrücken;2;Hauptspeisen;10;13;24,9;323,7;323,7
+224;Rehrücken;2;Hauptspeisen;10;12;26,9;322,8;322,8
+225;Gamsgulasch;2;Hauptspeisen;10;11;19,4;213,4;213,4
+225;Gamsgulasch;2;Hauptspeisen;10;6;18,4;110,4;110,4
+226;Putenschnitzel;2;Hauptspeisen;10;103;14,5;1493,5;1493,5
+227;Hendlbrust gegrillt;2;Hauptspeisen;10;106;16,4;1738,4;1738,4
+227;Hendlbrust gegrillt;2;Hauptspeisen;10;62;15,4;954,8;954,8
+228;Spareribs;2;Hauptspeisen;10;54;17,5;945;945
+229;Burger klassisch;2;Hauptspeisen;10;40;14,4;576;576
+229;Burger klassisch;2;Hauptspeisen;10;24;13,4;321,6;321,6
+230;Burger mit Speck;2;Hauptspeisen;10;84;15,5;1302;1302
+231;Cheeseburger;2;Hauptspeisen;10;375;14,5;5437,5;5437,5
+232;Pommes-Teller;2;Hauptspeisen;10;43;6,9;296,7;296,7
+233;Spaghetti Bolognese;2;Hauptspeisen;10;159;11,9;1892,1;1892,1
+234;Spaghetti Carbonara;2;Hauptspeisen;10;61;11,9;725,9;725,9
+234;Spaghetti Carbonara;2;Hauptspeisen;10;35;12,4;434;434
+234;Spaghetti Carbonara;2;Hauptspeisen;10;30;12,9;387;387
+235;Penne Arrabbiata;2;Hauptspeisen;10;121;11,4;1379,4;1379,4
+235;Penne Arrabbiata;2;Hauptspeisen;10;104;10,4;1081,6;1081,6
+236;Lasagne;2;Hauptspeisen;10;37;12,9;477,3;477,3
+237;Risotto mit Steinpilzen;2;Hauptspeisen;10;273;14,9;4067,7;4067,7
+238;Gemüseteller;2;Hauptspeisen;10;48;11,9;571,2;571,2
+238;Gemüseteller;2;Hauptspeisen;10;42;11,4;478,8;478,8
+240;Falafelteller;2;Hauptspeisen;10;77;11,9;916,3;916,3
+241;Bauernsalat mit Hendl;2;Hauptspeisen;10;217;13,5;2929,5;2929,5
+242;Caesar Salad;2;Hauptspeisen;10;40;12,4;496;496
+242;Caesar Salad;2;Hauptspeisen;10;25;13,4;335;335
+243;Nudelsalat mit Schinken;2;Hauptspeisen;10;126;9,9;1247,4;1247,4
+244;Wiener Würstel;2;Hauptspeisen;10;248;5,3;1314,4;1314,4
+244;Wiener Würstel;2;Hauptspeisen;10;142;5,7;809,4;809,4
+245;Debreziner;2;Hauptspeisen;10;76;5,8;440,8;440,8
+245;Debreziner;2;Hauptspeisen;10;35;6;210;210
+245;Debreziner;2;Hauptspeisen;10;28;5,6;156,8;156,8
+246;Käsekrainer;2;Hauptspeisen;10;123;6;738;738
+246;Käsekrainer;2;Hauptspeisen;10;114;6,4;729,6;729,6
+246;Käsekrainer;2;Hauptspeisen;10;103;6,2;638,6;638,6
+247;Schnitzelsemmel;2;Hauptspeisen;10;88;7,3;642,4;642,4
+247;Schnitzelsemmel;2;Hauptspeisen;10;70;7,7;539;539
+248;Toast Schinken-Käse;2;Hauptspeisen;10;458;6,5;2977;2977
+249;Omelette mit Speck;2;Hauptspeisen;10;131;8,4;1100,4;1100,4
+249;Omelette mit Speck;2;Hauptspeisen;10;113;9,4;1062,2;1062,2
+249;Omelette mit Speck;2;Hauptspeisen;10;104;8,9;925,6;925,6
+250;Bauernomelette;2;Hauptspeisen;10;51;9,4;479,4;479,4
+250;Bauernomelette;2;Hauptspeisen;10;25;9,9;247,5;247,5
+251;Eierspeise mit Speck;2;Hauptspeisen;10;132;8,4;1108,8;1108,8
+251;Eierspeise mit Speck;2;Hauptspeisen;10;93;8,9;827,7;827,7
+252;Frühstücksteller klein;2;Hauptspeisen;10;34;9,4;319,6;319,6
+252;Frühstücksteller klein;2;Hauptspeisen;10;24;8,4;201,6;201,6
+252;Frühstücksteller klein;2;Hauptspeisen;10;21;8,9;186,9;186,9
+252;Frühstücksteller klein;2;Hauptspeisen;10;18;8,9;160,2;160,2
+253;Frühstücksteller groß;2;Hauptspeisen;10;92;13,5;1242;1242
+256;Tagesteller Montag;2;Hauptspeisen;10;167;10,9;1820,3;1820,3
+258;Tagesteller Mittwoch;2;Hauptspeisen;10;96;11,4;1094,4;1094,4
+258;Tagesteller Mittwoch;2;Hauptspeisen;10;60;10,4;624;624
+260;Tagesteller Freitag;2;Hauptspeisen;10;45;11,4;513;513
+260;Tagesteller Freitag;2;Hauptspeisen;10;28;11,9;333,2;333,2
+261;Kinderschnitzel;2;Hauptspeisen;10;70;7,7;539;539
+261;Kinderschnitzel;2;Hauptspeisen;10;56;7,9;442,4;442,4
+262;Kinderspaghetti;2;Hauptspeisen;10;149;6,5;968,5;968,5
+301;Kaiserschmarrn klein;3;Desserts;10;63;7,9;497,7;497,7
+302;Kaiserschmarrn groß;3;Desserts;10;320;11,5;3680;3680
+303;Apfelstrudel;3;Desserts;10;297;5;1485;1485
+303;Apfelstrudel;3;Desserts;10;149;4,8;715,2;715,2
+304;Topfenstrudel;3;Desserts;10;49;5;245;245
+304;Topfenstrudel;3;Desserts;10;39;5,4;210,6;210,6
+306;Germknödel;3;Desserts;10;49;7,7;377,3;377,3
+306;Germknödel;3;Desserts;10;35;7,8;273;273
+306;Germknödel;3;Desserts;10;31;8;248;248
+306;Germknödel;3;Desserts;10;23;7,9;181,7;181,7
+307;Palatschinken Marmelade;3;Desserts;10;39;5,5;214,5;214,5
+308;Palatschinken Nuss;3;Desserts;10;72;6,4;460,8;460,8
+308;Palatschinken Nuss;3;Desserts;10;54;6;324;324
+311;Panna Cotta;3;Desserts;10;55;5,2;286;286
+311;Panna Cotta;3;Desserts;10;35;5,4;189;189
+311;Panna Cotta;3;Desserts;10;34;5;170;170
+312;Mohr im Hemd;3;Desserts;10;3;6,8;20,4;20,4
+312;Mohr im Hemd;3;Desserts;10;3;7,1;21,3;21,3
+312;Mohr im Hemd;3;Desserts;10;2;6,7;13,4;13,4
+312;Mohr im Hemd;3;Desserts;10;1;7;7;7
+313;Eisbecher Vanille;3;Desserts;10;286;5,9;1687,4;1687,4
+314;Eisbecher Schoko;3;Desserts;10;63;6,2;390,6;390,6
+316;Sachertorte;3;Desserts;10;182;4,9;891,8;891,8
+317;Buchteln;3;Desserts;10;16;6,7;107,2;107,2
+317;Buchteln;3;Desserts;10;12;6,6;79,2;79,2
+317;Buchteln;3;Desserts;10;11;6,3;69,3;69,3
+317;Buchteln;3;Desserts;10;11;6,4;70,4;70,4
+318;Topfenknödel;3;Desserts;10;234;7;1638;1638
+318;Topfenknödel;3;Desserts;10;187;7,4;1383,8;1383,8
+351;Pommes frites;4;Snacks & Beilagen;10;412;3,8;1565,6;1565,6
+351;Pommes frites;4;Snacks & Beilagen;10;395;4;1580;1580
+352;Kroketten;4;Snacks & Beilagen;10;216;3,9;842,4;842,4
+352;Kroketten;4;Snacks & Beilagen;10;143;3,8;543,4;543,4
+352;Kroketten;4;Snacks & Beilagen;10;118;4;472;472
+353;Bratkartoffeln;4;Snacks & Beilagen;10;167;4,2;701,4;701,4
+354;Petersilkartoffeln;4;Snacks & Beilagen;10;95;3,5;332,5;332,5
+355;Reis;4;Snacks & Beilagen;10;107;3,3;353,1;353,1
+355;Reis;4;Snacks & Beilagen;10;57;3,1;176,7;176,7
+356;Semmelknödel;4;Snacks & Beilagen;10;62;3,4;210,8;210,8
+356;Semmelknödel;4;Snacks & Beilagen;10;44;3,6;158,4;158,4
+356;Semmelknödel;4;Snacks & Beilagen;10;41;3,5;143,5;143,5
+356;Semmelknödel;4;Snacks & Beilagen;10;25;3,5;87,5;87,5
+357;Serviettenknödel;4;Snacks & Beilagen;10;24;3,6;86,4;86,4
+357;Serviettenknödel;4;Snacks & Beilagen;10;19;3,4;64,6;64,6
+359;Gemüsebeilage;4;Snacks & Beilagen;10;112;4,2;470,4;470,4
+360;Krautsalat;4;Snacks & Beilagen;10;66;3,2;211,2;211,2
+362;Kartoffelsalat;4;Snacks & Beilagen;10;68;3,6;244,8;244,8
+363;Preiselbeeren;4;Snacks & Beilagen;10;168;1,2;201,6;201,6
+364;Sauce Tartare;4;Snacks & Beilagen;10;88;1,2;105,6;105,6
+365;Ketchup;4;Snacks & Beilagen;10;168;0,9;151,2;151,2
+365;Ketchup;4;Snacks & Beilagen;10;132;0,9;118,8;118,8
+365;Ketchup;4;Snacks & Beilagen;10;124;0,9;111,6;111,6
+366;Mayonnaise;4;Snacks & Beilagen;10;65;0,9;58,5;58,5
+366;Mayonnaise;4;Snacks & Beilagen;10;60;0,9;54;54
+367;Extra Semmel;4;Snacks & Beilagen;10;82;1,2;98,4;98,4
+367;Extra Semmel;4;Snacks & Beilagen;10;59;1,2;70,8;70,8
+367;Extra Semmel;4;Snacks & Beilagen;10;48;1,2;57,6;57,6
+369;Butter;4;Snacks & Beilagen;10;89;1,1;97,9;97,9
+369;Butter;4;Snacks & Beilagen;10;86;1,1;94,6;94,6
+370;Aufschnitt klein;4;Snacks & Beilagen;10;8;5,9;47,2;47,2
+370;Aufschnitt klein;4;Snacks & Beilagen;10;4;5,8;23,2;23,2
+370;Aufschnitt klein;4;Snacks & Beilagen;10;4;6;24;24
+370;Aufschnitt klein;4;Snacks & Beilagen;10;4;6,1;24,4;24,4
+370;Aufschnitt klein;4;Snacks & Beilagen;10;3;5,7;17,1;17,1
+371;Salzstangerl;4;Snacks & Beilagen;10;164;1,2;196,8;196,8
+372;Nussbrot;4;Snacks & Beilagen;10;244;2,2;536,8;536,8
+401;Märzen 0,3 l;5;Bier;20;1385;3,3;4570,5;4570,5
+401;Märzen 0,3 l;5;Bier;20;867;3,1;2687,7;2687,7
+402;Märzen 0,5 l;5;Bier;20;693;4,3;2979,9;2979,9
+402;Märzen 0,5 l;5;Bier;20;615;4,4;2706;2706
+402;Märzen 0,5 l;5;Bier;20;564;4,5;2538;2538
+402;Märzen 0,5 l;5;Bier;20;287;4,4;1262,8;1262,8
+403;Märzen 1,0 l;5;Bier;20;339;8;2712;2712
+403;Märzen 1,0 l;5;Bier;20;324;8,4;2721,6;2721,6
+403;Märzen 1,0 l;5;Bier;20;122;8,4;1024,8;1024,8
+404;Pils 0,3 l;5;Bier;20;193;3,2;617,6;617,6
+404;Pils 0,3 l;5;Bier;20;181;3,3;597,3;597,3
+404;Pils 0,3 l;5;Bier;20;100;3,3;330;330
+404;Pils 0,3 l;5;Bier;20;89;3,3;293,7;293,7
+404;Pils 0,3 l;5;Bier;20;72;3,4;244,8;244,8
+405;Pils 0,5 l;5;Bier;20;340;4,4;1496;1496
+405;Pils 0,5 l;5;Bier;20;220;4,6;1012;1012
+405;Pils 0,5 l;5;Bier;20;195;4,5;877,5;877,5
+406;Weizen 0,3 l;5;Bier;20;240;3,5;840;840
+406;Weizen 0,3 l;5;Bier;20;182;3,3;600,6;600,6
+407;Weizen 0,5 l;5;Bier;20;162;4,7;761,4;761,4
+407;Weizen 0,5 l;5;Bier;20;130;4,5;585;585
+407;Weizen 0,5 l;5;Bier;20;72;4,6;331,2;331,2
+410;Radler 0,5 l;5;Bier;20;480;4,2;2016;2016
+412;Bockbier 0,3 l;5;Bier;20;68;3,8;258,4;258,4
+412;Bockbier 0,3 l;5;Bier;20;52;3,9;202,8;202,8
+412;Bockbier 0,3 l;5;Bier;20;51;3,8;193,8;193,8
+412;Bockbier 0,3 l;5;Bier;20;44;4;176;176
+412;Bockbier 0,3 l;5;Bier;20;28;4;112;112
+413;Kellerbier 0,5 l;5;Bier;20;148;4,9;725,2;725,2
+414;Alkoholfreies Bier 0,33 l;5;Bier;20;58;3,7;214,6;214,6
+414;Alkoholfreies Bier 0,33 l;5;Bier;20;54;3,5;189;189
+415;Weizen alkoholfrei 0,5 l;5;Bier;20;266;4,4;1170,4;1170,4
+415;Weizen alkoholfrei 0,5 l;5;Bier;20;163;4,6;749,8;749,8
+416;Flaschenbier 0,33 l;5;Bier;20;858;3,8;3260,4;3260,4
+417;Zitronenradler 0,5 l;5;Bier;20;307;4,2;1289,4;1289,4
+417;Zitronenradler 0,5 l;5;Bier;20;263;4,4;1157,2;1157,2
+418;Almradler 0,33 l;5;Bier;20;87;3,6;313,2;313,2
+419;Festbier 0,5 l;5;Bier;20;154;4,9;754,6;754,6
+420;Schnitt 0,2 l;5;Bier;20;131;2,7;353,7;353,7
+420;Schnitt 0,2 l;5;Bier;20;115;2,5;287,5;287,5
+420;Schnitt 0,2 l;5;Bier;20;81;2,6;210,6;210,6
+421;Pfiff 0,2 l;5;Bier;20;327;2,6;850,2;850,2
+422;Seidl 0,3 l;5;Bier;20;101;3,2;323,2;323,2
+422;Seidl 0,3 l;5;Bier;20;83;3,1;257,3;257,3
+422;Seidl 0,3 l;5;Bier;20;69;3,3;227,7;227,7
+422;Seidl 0,3 l;5;Bier;20;67;3,2;214,4;214,4
+423;Krügerl 0,5 l;5;Bier;20;1366;4,4;6010,4;6010,4
+424;Maß 1,0 l;5;Bier;20;23;7,9;181,7;181,7
+424;Maß 1,0 l;5;Bier;20;19;8,4;159,6;159,6
+424;Maß 1,0 l;5;Bier;20;17;8,4;142,8;142,8
+424;Maß 1,0 l;5;Bier;20;14;8,9;124,6;124,6
+424;Maß 1,0 l;5;Bier;20;11;8,4;92,4;92,4
+425;Bierprobe 3x0,2 l;5;Bier;20;25;7,7;192,5;192,5
+425;Bierprobe 3x0,2 l;5;Bier;20;13;7,3;94,9;94,9
+426;Hausbier 0,5 l;5;Bier;20;235;4,6;1081;1081
+451;Grüner Veltliner 1/8;6;Wein & Sekt;20;504;3,1;1562,4;1562,4
+451;Grüner Veltliner 1/8;6;Wein & Sekt;20;377;3,2;1206,4;1206,4
+451;Grüner Veltliner 1/8;6;Wein & Sekt;20;377;3,3;1244,1;1244,1
+452;Grüner Veltliner 1/4;6;Wein & Sekt;20;50;6;300;300
+452;Grüner Veltliner 1/4;6;Wein & Sekt;20;44;5,6;246,4;246,4
+453;Grüner Veltliner 0,75 l;6;Wein & Sekt;20;95;21,5;2042,5;2042,5
+454;Riesling 1/8;6;Wein & Sekt;20;57;3,3;188,1;188,1
+454;Riesling 1/8;6;Wein & Sekt;20;53;3,4;180,2;180,2
+454;Riesling 1/8;6;Wein & Sekt;20;43;3,5;150,5;150,5
+455;Riesling 1/4;6;Wein & Sekt;20;186;6,2;1153,2;1153,2
+456;Riesling 0,75 l;6;Wein & Sekt;20;23;25,4;584,2;584,2
+456;Riesling 0,75 l;6;Wein & Sekt;20;18;24,4;439,2;439,2
+456;Riesling 0,75 l;6;Wein & Sekt;20;11;23,9;262,9;262,9
+457;Welschriesling 1/8;6;Wein & Sekt;20;123;3,2;393,6;393,6
+457;Welschriesling 1/8;6;Wein & Sekt;20;112;3;336;336
+458;Welschriesling 1/4;6;Wein & Sekt;20;21;5,8;121,8;121,8
+458;Welschriesling 1/4;6;Wein & Sekt;20;18;5,5;99;99
+458;Welschriesling 1/4;6;Wein & Sekt;20;16;5,7;91,2;91,2
+458;Welschriesling 1/4;6;Wein & Sekt;20;13;5,4;70,2;70,2
+458;Welschriesling 1/4;6;Wein & Sekt;20;11;5,6;61,6;61,6
+459;Chardonnay 1/8;6;Wein & Sekt;20;95;3,5;332,5;332,5
+459;Chardonnay 1/8;6;Wein & Sekt;20;93;3,7;344,1;344,1
+460;Chardonnay 0,75 l;6;Wein & Sekt;20;63;27,4;1726,2;1726,2
+460;Chardonnay 0,75 l;6;Wein & Sekt;20;39;25,9;1010,1;1010,1
+461;Sauvignon Blanc 1/8;6;Wein & Sekt;20;143;4;572;572
+461;Sauvignon Blanc 1/8;6;Wein & Sekt;20;132;3,8;501,6;501,6
+462;Sauvignon Blanc 0,75 l;6;Wein & Sekt;20;99;28,9;2861,1;2861,1
+463;Weißburgunder 1/8;6;Wein & Sekt;20;54;3,6;194,4;194,4
+463;Weißburgunder 1/8;6;Wein & Sekt;20;35;3,4;119;119
+464;Weißburgunder 1/4;6;Wein & Sekt;20;335;6,4;2144;2144
+465;Muskateller 1/8;6;Wein & Sekt;20;73;3,5;255,5;255,5
+465;Muskateller 1/8;6;Wein & Sekt;20;26;3,7;96,2;96,2
+466;Muskateller 0,75 l;6;Wein & Sekt;20;81;25,5;2065,5;2065,5
+467;Zweigelt 1/8;6;Wein & Sekt;20;200;3,3;660;660
+469;Zweigelt 0,75 l;6;Wein & Sekt;20;15;23,4;351;351
+469;Zweigelt 0,75 l;6;Wein & Sekt;20;7;22,4;156,8;156,8
+470;Blaufränkisch 1/8;6;Wein & Sekt;20;227;3,5;794,5;794,5
+470;Blaufränkisch 1/8;6;Wein & Sekt;20;190;3,7;703;703
+471;Blaufränkisch 0,75 l;6;Wein & Sekt;20;8;27,9;223,2;223,2
+471;Blaufränkisch 0,75 l;6;Wein & Sekt;20;7;25,9;181,3;181,3
+472;St. Laurent 1/8;6;Wein & Sekt;20;17;3,7;62,9;62,9
+472;St. Laurent 1/8;6;Wein & Sekt;20;16;3,9;62,4;62,4
+472;St. Laurent 1/8;6;Wein & Sekt;20;13;3,8;49,4;49,4
+473;Merlot 1/8;6;Wein & Sekt;20;73;3,7;270,1;270,1
+473;Merlot 1/8;6;Wein & Sekt;20;55;3,7;203,5;203,5
+473;Merlot 1/8;6;Wein & Sekt;20;51;3,6;183,6;183,6
+473;Merlot 1/8;6;Wein & Sekt;20;46;3,8;174,8;174,8
+474;Merlot 0,75 l;6;Wein & Sekt;20;72;28,4;2044,8;2044,8
+474;Merlot 0,75 l;6;Wein & Sekt;20;42;26,9;1129,8;1129,8
+475;Cuvée rot 1/8;6;Wein & Sekt;20;37;4,1;151,7;151,7
+475;Cuvée rot 1/8;6;Wein & Sekt;20;26;4,3;111,8;111,8
+476;Cuvée rot 0,75 l;6;Wein & Sekt;20;10;33,4;334;334
+476;Cuvée rot 0,75 l;6;Wein & Sekt;20;8;31,4;251,2;251,2
+476;Cuvée rot 0,75 l;6;Wein & Sekt;20;5;32,4;162;162
+477;Spätburgunder 0,75 l;6;Wein & Sekt;20;3;38,9;116,7;116,7
+477;Spätburgunder 0,75 l;6;Wein & Sekt;20;2;37,4;74,8;74,8
+477;Spätburgunder 0,75 l;6;Wein & Sekt;20;2;37,9;75,8;75,8
+477;Spätburgunder 0,75 l;6;Wein & Sekt;20;2;39,9;79,8;79,8
+478;Rosé 1/8;6;Wein & Sekt;20;106;3,2;339,2;339,2
+478;Rosé 1/8;6;Wein & Sekt;20;64;3,4;217,6;217,6
+479;Rosé 0,75 l;6;Wein & Sekt;20;22;22,5;495;495
+480;Weißer Spritzer 1/4;6;Wein & Sekt;20;291;3,2;931,2;931,2
+480;Weißer Spritzer 1/4;6;Wein & Sekt;20;209;3,3;689,7;689,7
+480;Weißer Spritzer 1/4;6;Wein & Sekt;20;126;3,1;390,6;390,6
+481;Roter Spritzer 1/4;6;Wein & Sekt;20;56;3,3;184,8;184,8
+483;Sturm 1/4;6;Wein & Sekt;20;30;3,8;114;114
+483;Sturm 1/4;6;Wein & Sekt;20;17;3,9;66,3;66,3
+483;Sturm 1/4;6;Wein & Sekt;20;17;4;68;68
+484;Hugo 0,2 l;6;Wein & Sekt;20;27;5,5;148,5;148,5
+485;Aperol Spritz 0,2 l;6;Wein & Sekt;20;98;5,9;578,2;578,2
+486;Prosecco 0,1 l;6;Wein & Sekt;20;86;4,2;361,2;361,2
+486;Prosecco 0,1 l;6;Wein & Sekt;20;56;4,3;240,8;240,8
+486;Prosecco 0,1 l;6;Wein & Sekt;20;30;4,1;123;123
+487;Prosecco 0,75 l;6;Wein & Sekt;20;5;24,4;122;122
+487;Prosecco 0,75 l;6;Wein & Sekt;20;5;25,4;127;127
+488;Sekt 0,1 l;6;Wein & Sekt;20;33;3,9;128,7;128,7
+488;Sekt 0,1 l;6;Wein & Sekt;20;15;3,8;57;57
+488;Sekt 0,1 l;6;Wein & Sekt;20;15;4;60;60
+488;Sekt 0,1 l;6;Wein & Sekt;20;13;3,9;50,7;50,7
+489;Sekt 0,75 l;6;Wein & Sekt;20;7;25,9;181,3;181,3
+489;Sekt 0,75 l;6;Wein & Sekt;20;6;26,9;161,4;161,4
+489;Sekt 0,75 l;6;Wein & Sekt;20;4;26,4;105,6;105,6
+489;Sekt 0,75 l;6;Wein & Sekt;20;3;27,4;82,2;82,2
+490;Champagner 0,75 l;6;Wein & Sekt;20;2;141,9;283,8;283,8
+490;Champagner 0,75 l;6;Wein & Sekt;20;1;133,9;133,9;133,9
+491;Glühwein 0,2 l;6;Wein & Sekt;20;38;4,1;155,8;155,8
+491;Glühwein 0,2 l;6;Wein & Sekt;20;37;4,3;159,1;159,1
+493;Punsch 0,2 l;6;Wein & Sekt;20;33;4,4;145,2;145,2
+494;Kinderpunsch 0,2 l;6;Wein & Sekt;20;45;3,2;144;144
+501;Obstler 2 cl;7;Spirituosen;20;632;3,2;2022,4;2022,4
+502;Obstler 4 cl;7;Spirituosen;20;52;5,4;280,8;280,8
+502;Obstler 4 cl;7;Spirituosen;20;42;5,8;243,6;243,6
+503;Zirbenschnaps 2 cl;7;Spirituosen;20;251;3,4;853,4;853,4
+504;Zirbenschnaps 4 cl;7;Spirituosen;20;183;5,9;1079,7;1079,7
+505;Marillenbrand 2 cl;7;Spirituosen;20;69;3,7;255,3;255,3
+505;Marillenbrand 2 cl;7;Spirituosen;20;48;3,9;187,2;187,2
+506;Williamsbirne 2 cl;7;Spirituosen;20;288;3,6;1036,8;1036,8
+507;Vogelbeere 2 cl;7;Spirituosen;20;26;4,1;106,6;106,6
+507;Vogelbeere 2 cl;7;Spirituosen;20;24;4,3;103,2;103,2
+508;Enzian 2 cl;7;Spirituosen;20;116;4,4;510,4;510,4
+509;Kräuterlikör 2 cl;7;Spirituosen;20;67;3;201;201
+510;Magenbitter 2 cl;7;Spirituosen;20;177;3;531;531
+511;Ramazzotti 4 cl;7;Spirituosen;20;81;4,6;372,6;372,6
+512;Averna 4 cl;7;Spirituosen;20;149;4,6;685,4;685,4
+513;Fernet 2 cl;7;Spirituosen;20;122;3,2;390,4;390,4
+514;Wodka 4 cl;7;Spirituosen;20;92;4,8;441,6;441,6
+515;Gin 4 cl;7;Spirituosen;20;28;5,2;145,6;145,6
+515;Gin 4 cl;7;Spirituosen;20;21;5,4;113,4;113,4
+515;Gin 4 cl;7;Spirituosen;20;17;5;85;85
+516;Gin Tonic;7;Spirituosen;20;104;8,5;884;884
+517;Whiskey 4 cl;7;Spirituosen;20;61;5,6;341,6;341,6
+517;Whiskey 4 cl;7;Spirituosen;20;51;6;306;306
+518;Whiskey Cola;7;Spirituosen;20;24;9,4;225,6;225,6
+518;Whiskey Cola;7;Spirituosen;20;15;8,4;126;126
+519;Rum 4 cl;7;Spirituosen;20;74;5,2;384,8;384,8
+521;Bacardi Cola;7;Spirituosen;20;35;8,5;297,5;297,5
+522;Tequila 2 cl;7;Spirituosen;20;11;3,7;40,7;40,7
+522;Tequila 2 cl;7;Spirituosen;20;10;3,5;35;35
+523;Baileys 4 cl;7;Spirituosen;20;14;4,5;63;63
+523;Baileys 4 cl;7;Spirituosen;20;10;4,7;47;47
+525;Amaretto 4 cl;7;Spirituosen;20;81;4,4;356,4;356,4
+526;Sambuca 2 cl;7;Spirituosen;20;54;3,4;183,6;183,6
+527;Grappa 2 cl;7;Spirituosen;20;212;3,8;805,6;805,6
+528;Cognac 4 cl;7;Spirituosen;20;23;7,1;163,3;163,3
+528;Cognac 4 cl;7;Spirituosen;20;20;6,7;134;134
+529;Weinbrand 4 cl;7;Spirituosen;20;30;5,2;156;156
+530;Schnapsprobe 5x2 cl;7;Spirituosen;20;10;12,4;124;124
+530;Schnapsprobe 5x2 cl;7;Spirituosen;20;10;12,9;129;129
+530;Schnapsprobe 5x2 cl;7;Spirituosen;20;8;12,4;99,2;99,2
+530;Schnapsprobe 5x2 cl;7;Spirituosen;20;6;11,9;71,4;71,4
+531;Longdrink Standard;7;Spirituosen;20;4;8;32;32
+531;Longdrink Standard;7;Spirituosen;20;4;7,9;31,6;31,6
+531;Longdrink Standard;7;Spirituosen;20;4;8,4;33,6;33,6
+531;Longdrink Standard;7;Spirituosen;20;2;8,4;16,8;16,8
+531;Longdrink Standard;7;Spirituosen;20;2;8,4;16,8;16,8
+532;Cocktail des Hauses;7;Spirituosen;20;19;9,8;186,2;186,2
+533;Caipirinha;7;Spirituosen;20;115;9,9;1138,5;1138,5
+533;Caipirinha;7;Spirituosen;20;112;9,4;1052,8;1052,8
+533;Caipirinha;7;Spirituosen;20;103;9,4;968,2;968,2
+534;Mojito;7;Spirituosen;20;31;9,4;291,4;291,4
+534;Mojito;7;Spirituosen;20;16;9,9;158,4;158,4
+534;Mojito;7;Spirituosen;20;11;9,4;103,4;103,4
+601;Mineralwasser 0,25 l;8;Alkoholfreie Getränke;20;338;2,5;845;845
+601;Mineralwasser 0,25 l;8;Alkoholfreie Getränke;20;308;2,3;708,4;708,4
+603;Mineralwasser 1,0 l;8;Alkoholfreie Getränke;20;33;6,2;204,6;204,6
+604;Cola 0,25 l;8;Alkoholfreie Getränke;20;406;2,8;1136,8;1136,8
+605;Cola 0,33 l;8;Alkoholfreie Getränke;20;626;3,4;2128,4;2128,4
+606;Cola 0,5 l;8;Alkoholfreie Getränke;20;194;4,4;853,6;853,6
+607;Cola light 0,33 l;8;Alkoholfreie Getränke;20;37;3,3;122,1;122,1
+607;Cola light 0,33 l;8;Alkoholfreie Getränke;20;35;3,5;122,5;122,5
+607;Cola light 0,33 l;8;Alkoholfreie Getränke;20;22;3,4;74,8;74,8
+608;Fanta 0,25 l;8;Alkoholfreie Getränke;20;119;2,8;333,2;333,2
+608;Fanta 0,25 l;8;Alkoholfreie Getränke;20;65;2,8;182;182
+608;Fanta 0,25 l;8;Alkoholfreie Getränke;20;51;2,8;142,8;142,8
+608;Fanta 0,25 l;8;Alkoholfreie Getränke;20;48;2,7;129,6;129,6
+608;Fanta 0,25 l;8;Alkoholfreie Getränke;20;48;2,9;139,2;139,2
+611;Almdudler 0,25 l;8;Alkoholfreie Getränke;20;43;2,9;124,7;124,7
+611;Almdudler 0,25 l;8;Alkoholfreie Getränke;20;31;2,8;86,8;86,8
+611;Almdudler 0,25 l;8;Alkoholfreie Getränke;20;28;2,7;75,6;75,6
+612;Almdudler 0,33 l;8;Alkoholfreie Getränke;20;244;3,4;829,6;829,6
+612;Almdudler 0,33 l;8;Alkoholfreie Getränke;20;193;3,4;656,2;656,2
+612;Almdudler 0,33 l;8;Alkoholfreie Getränke;20;184;3,3;607,2;607,2
+612;Almdudler 0,33 l;8;Alkoholfreie Getränke;20;148;3,5;518;518
+616;Apfelsaft gespritzt 0,5 l;8;Alkoholfreie Getränke;20;714;4,2;2998,8;2998,8
+618;Orangensaft 0,5 l;8;Alkoholfreie Getränke;20;104;5,2;540,8;540,8
+620;Traubensaft 0,25 l;8;Alkoholfreie Getränke;20;126;2,9;365,4;365,4
+620;Traubensaft 0,25 l;8;Alkoholfreie Getränke;20;58;3,1;179,8;179,8
+620;Traubensaft 0,25 l;8;Alkoholfreie Getränke;20;55;3;165;165
+622;Tomatensaft 0,2 l;8;Alkoholfreie Getränke;20;46;3,1;142,6;142,6
+622;Tomatensaft 0,2 l;8;Alkoholfreie Getränke;20;26;3,3;85,8;85,8
+623;Eistee Pfirsich 0,33 l;8;Alkoholfreie Getränke;20;62;3,4;210,8;210,8
+624;Eistee Zitrone 0,5 l;8;Alkoholfreie Getränke;20;258;4,3;1109,4;1109,4
+624;Eistee Zitrone 0,5 l;8;Alkoholfreie Getränke;20;241;4,5;1084,5;1084,5
+627;Tonic Water 0,2 l;8;Alkoholfreie Getränke;20;157;3,2;502,4;502,4
+629;Soda Zitrone 0,25 l;8;Alkoholfreie Getränke;20;79;2,1;165,9;165,9
+629;Soda Zitrone 0,25 l;8;Alkoholfreie Getränke;20;72;2,2;158,4;158,4
+629;Soda Zitrone 0,25 l;8;Alkoholfreie Getränke;20;49;2,2;107,8;107,8
+629;Soda Zitrone 0,25 l;8;Alkoholfreie Getränke;20;48;2,2;105,6;105,6
+629;Soda Zitrone 0,25 l;8;Alkoholfreie Getränke;20;44;2,3;101,2;101,2
+631;Kracherl 0,33 l;8;Alkoholfreie Getränke;20;49;3,1;151,9;151,9
+631;Kracherl 0,33 l;8;Alkoholfreie Getränke;20;28;3,3;92,4;92,4
+632;Sirupwasser 0,25 l;8;Alkoholfreie Getränke;20;181;2,2;398,2;398,2
+633;Kindercocktail;8;Alkoholfreie Getränke;20;85;3,8;323;323
+634;Molke 0,33 l;8;Alkoholfreie Getränke;20;84;3,4;285,6;285,6
+634;Molke 0,33 l;8;Alkoholfreie Getränke;20;78;3,5;273;273
+634;Molke 0,33 l;8;Alkoholfreie Getränke;20;67;3,3;221,1;221,1
+634;Molke 0,33 l;8;Alkoholfreie Getränke;20;55;3,4;187;187
+635;Buttermilch 0,25 l;8;Alkoholfreie Getränke;20;55;2,7;148,5;148,5
+635;Buttermilch 0,25 l;8;Alkoholfreie Getränke;20;55;2,9;159,5;159,5
+635;Buttermilch 0,25 l;8;Alkoholfreie Getränke;20;37;2,8;103,6;103,6
+636;Milch 0,25 l;8;Alkoholfreie Getränke;20;144;2,4;345,6;345,6
+638;Zitronenlimonade 0,5 l;8;Alkoholfreie Getränke;20;75;4,3;322,5;322,5
+638;Zitronenlimonade 0,5 l;8;Alkoholfreie Getränke;20;41;4,5;184,5;184,5
+701;Kleiner Brauner;9;Kaffee & Tee;20;699;2,8;1957,2;1957,2
+701;Kleiner Brauner;9;Kaffee & Tee;20;552;3;1656;1656
+702;Großer Brauner;9;Kaffee & Tee;20;207;4,3;890,1;890,1
+702;Großer Brauner;9;Kaffee & Tee;20;157;4,1;643,7;643,7
+703;Kleiner Schwarzer;9;Kaffee & Tee;20;215;2,8;602;602
+704;Großer Schwarzer;9;Kaffee & Tee;20;40;4,1;164;164
+704;Großer Schwarzer;9;Kaffee & Tee;20;39;4,2;163,8;163,8
+704;Großer Schwarzer;9;Kaffee & Tee;20;18;4;72;72
+705;Verlängerter;9;Kaffee & Tee;20;356;3,2;1139,2;1139,2
+706;Melange;9;Kaffee & Tee;20;555;3,6;1998;1998
+707;Cappuccino;9;Kaffee & Tee;20;778;3,7;2878,6;2878,6
+707;Cappuccino;9;Kaffee & Tee;20;389;3,9;1517,1;1517,1
+708;Latte Macchiato;9;Kaffee & Tee;20;111;4,2;466,2;466,2
+709;Espresso;9;Kaffee & Tee;20;314;2,8;879,2;879,2
+711;Espresso Macchiato;9;Kaffee & Tee;20;98;3;294;294
+712;Milchkaffee;9;Kaffee & Tee;20;185;3,9;721,5;721,5
+712;Milchkaffee;9;Kaffee & Tee;20;167;4;668;668
+712;Milchkaffee;9;Kaffee & Tee;20;85;3,8;323;323
+713;Eiskaffee klein;9;Kaffee & Tee;20;50;5,4;270;270
+713;Eiskaffee klein;9;Kaffee & Tee;20;38;5;190;190
+715;Häferlkaffee;9;Kaffee & Tee;20;157;3,4;533,8;533,8
+716;Tee Kräuter;9;Kaffee & Tee;20;217;3,3;716,1;716,1
+716;Tee Kräuter;9;Kaffee & Tee;20;145;3,1;449,5;449,5
+717;Tee Früchte;9;Kaffee & Tee;20;30;3,3;99;99
+717;Tee Früchte;9;Kaffee & Tee;20;25;3,1;77,5;77,5
+717;Tee Früchte;9;Kaffee & Tee;20;14;3,2;44,8;44,8
+718;Tee Pfefferminz;9;Kaffee & Tee;20;25;3,1;77,5;77,5
+718;Tee Pfefferminz;9;Kaffee & Tee;20;20;3,2;64;64
+718;Tee Pfefferminz;9;Kaffee & Tee;20;10;3,3;33;33
+719;Tee Schwarztee;9;Kaffee & Tee;20;241;3,3;795,3;795,3
+719;Tee Schwarztee;9;Kaffee & Tee;20;106;3,1;328,6;328,6
+720;Heiße Schokolade;9;Kaffee & Tee;20;27;4;108;108
+720;Heiße Schokolade;9;Kaffee & Tee;20;25;3,9;97,5;97,5
+720;Heiße Schokolade;9;Kaffee & Tee;20;15;3,9;58,5;58,5
+720;Heiße Schokolade;9;Kaffee & Tee;20;12;3,8;45,6;45,6
+901;ohne Zwiebel;10;Sonstiges;10;52;0;0;0
+902;ohne Sauce;10;Sonstiges;10;4;0;0;0
+902;ohne Sauce;10;Sonstiges;10;2;0;0;0
+903;extra scharf;10;Sonstiges;10;12;0;0;0
+904;Beilage tauschen;10;Sonstiges;10;19;0;0;0
+904;Beilage tauschen;10;Sonstiges;10;19;0;0;0
+904;Beilage tauschen;10;Sonstiges;10;12;0;0;0
+905;Salat statt Pommes;10;Sonstiges;10;13;0;0;0
+905;Salat statt Pommes;10;Sonstiges;10;9;0;0;0
+905;Salat statt Pommes;10;Sonstiges;10;7;0;0;0
+905;Salat statt Pommes;10;Sonstiges;10;6;0;0;0
+906;ohne Speck;10;Sonstiges;10;14;0;0;0
+906;ohne Speck;10;Sonstiges;10;14;0;0;0
+906;ohne Speck;10;Sonstiges;10;13;0;0;0
+907;gut durch;10;Sonstiges;10;59;0;0;0
+908;medium;10;Sonstiges;10;9;0;0;0
+909;Kinderportion;10;Sonstiges;10;22;0;0;0
+909;Kinderportion;10;Sonstiges;10;21;0;0;0
+909;Kinderportion;10;Sonstiges;10;13;0;0;0
+910;extra Teller;10;Sonstiges;10;17;0;0;0
+910;extra Teller;10;Sonstiges;10;12;0;0;0
+911;zum Mitnehmen;10;Sonstiges;10;3;0;0;0
+911;zum Mitnehmen;10;Sonstiges;10;2;0;0;0
+912;ohne Eis;10;Sonstiges;10;49;0;0;0
+981;SCHANK;10;Sonstiges;20;88;9,15;805,2;805,2
+981;SCHANK;10;Sonstiges;20;86;5,37;461,82;461,82
+981;SCHANK;10;Sonstiges;20;79;4,24;334,96;334,96
+981;SCHANK;10;Sonstiges;20;78;5,03;392,34;392,34
+981;SCHANK;10;Sonstiges;20;77;3,71;285,67;285,67
+981;SCHANK;10;Sonstiges;20;77;11,82;910,14;910,14
+981;SCHANK;10;Sonstiges;20;73;8,95;653,35;653,35
+981;SCHANK;10;Sonstiges;20;71;2,24;159,04;159,04
+981;SCHANK;10;Sonstiges;20;67;6,77;453,59;453,59
+981;SCHANK;10;Sonstiges;20;65;3,59;233,35;233,35
+981;SCHANK;10;Sonstiges;20;63;13,28;836,64;836,64
+981;SCHANK;10;Sonstiges;20;61;11,3;689,3;689,3
+981;SCHANK;10;Sonstiges;20;60;5,69;341,4;341,4
+981;SCHANK;10;Sonstiges;20;59;5,7;336,3;336,3
+981;SCHANK;10;Sonstiges;20;59;4,08;240,72;240,72
+981;SCHANK;10;Sonstiges;20;58;11,8;684,4;684,4
+981;SCHANK;10;Sonstiges;20;58;2,15;124,7;124,7
+981;SCHANK;10;Sonstiges;20;57;3,83;218,31;218,31
+981;SCHANK;10;Sonstiges;20;57;5,94;338,58;338,58
+981;SCHANK;10;Sonstiges;20;55;8,2;451;451
+981;SCHANK;10;Sonstiges;20;53;5,31;281,43;281,43
+981;SCHANK;10;Sonstiges;20;53;10,57;560,21;560,21
+981;SCHANK;10;Sonstiges;20;51;5,77;294,27;294,27
+981;SCHANK;10;Sonstiges;20;41;17,17;703,97;703,97
+981;SCHANK;10;Sonstiges;20;39;8,41;327,99;327,99
+981;SCHANK;10;Sonstiges;20;35;15,09;528,15;528,15
+981;SCHANK;10;Sonstiges;20;34;4,55;154,7;154,7
+981;SCHANK;10;Sonstiges;20;32;11,4;364,8;364,8
+981;SCHANK;10;Sonstiges;20;32;5,69;182,08;182,08
+981;SCHANK;10;Sonstiges;20;30;5,33;159,9;159,9
+982;TAGESKARTE;10;Sonstiges;10;55;23,28;1280,4;1280,4
+982;TAGESKARTE;10;Sonstiges;10;54;12,42;670,68;670,68
+982;TAGESKARTE;10;Sonstiges;10;47;7,44;349,68;349,68
+982;TAGESKARTE;10;Sonstiges;10;45;8,36;376,2;376,2
+982;TAGESKARTE;10;Sonstiges;10;43;26,49;1139,07;1139,07
+982;TAGESKARTE;10;Sonstiges;10;42;28,38;1191,96;1191,96
+982;TAGESKARTE;10;Sonstiges;10;35;10,01;350,35;350,35
+982;TAGESKARTE;10;Sonstiges;10;31;13,25;410,75;410,75
+982;TAGESKARTE;10;Sonstiges;10;31;8,61;266,91;266,91
+982;TAGESKARTE;10;Sonstiges;10;25;23,83;595,75;595,75
+982;TAGESKARTE;10;Sonstiges;10;24;17,04;408,96;408,96
+982;TAGESKARTE;10;Sonstiges;10;23;12,12;278,76;278,76
+982;TAGESKARTE;10;Sonstiges;10;22;3,82;84,04;84,04
+982;TAGESKARTE;10;Sonstiges;10;22;22,51;495,22;495,22
+982;TAGESKARTE;10;Sonstiges;10;21;19,58;411,18;411,18
+983;GRUPPENMENUE;10;Sonstiges;10;9;18,67;168,03;168,03
+983;GRUPPENMENUE;10;Sonstiges;10;8;25,62;204,96;204,96
+983;GRUPPENMENUE;10;Sonstiges;10;8;24,93;199,44;199,44
+983;GRUPPENMENUE;10;Sonstiges;10;8;14,22;113,76;113,76
+983;GRUPPENMENUE;10;Sonstiges;10;8;50,32;402,56;402,56
+983;GRUPPENMENUE;10;Sonstiges;10;7;21,65;151,55;151,55
+983;GRUPPENMENUE;10;Sonstiges;10;7;32,55;227,85;227,85
+983;GRUPPENMENUE;10;Sonstiges;10;7;15,71;109,97;109,97
+983;GRUPPENMENUE;10;Sonstiges;10;7;15,28;106,96;106,96
+983;GRUPPENMENUE;10;Sonstiges;10;7;37,1;259,7;259,7
+983;GRUPPENMENUE;10;Sonstiges;10;7;17,67;123,69;123,69
+983;GRUPPENMENUE;10;Sonstiges;10;7;40,74;285,18;285,18
+983;GRUPPENMENUE;10;Sonstiges;10;7;33,8;236,6;236,6
+983;GRUPPENMENUE;10;Sonstiges;10;7;18,38;128,66;128,66
+983;GRUPPENMENUE;10;Sonstiges;10;6;39,57;237,42;237,42
+983;GRUPPENMENUE;10;Sonstiges;10;6;22,69;136,14;136,14
+983;GRUPPENMENUE;10;Sonstiges;10;6;65,99;395,94;395,94
+983;GRUPPENMENUE;10;Sonstiges;10;6;9,89;59,34;59,34
+983;GRUPPENMENUE;10;Sonstiges;10;6;30,63;183,78;183,78
+983;GRUPPENMENUE;10;Sonstiges;10;6;34,88;209,28;209,28
+983;GRUPPENMENUE;10;Sonstiges;10;5;33,45;167,25;167,25
+983;GRUPPENMENUE;10;Sonstiges;10;5;19,83;99,15;99,15
+983;GRUPPENMENUE;10;Sonstiges;10;5;47,7;238,5;238,5
+983;GRUPPENMENUE;10;Sonstiges;10;5;29,65;148,25;148,25
+983;GRUPPENMENUE;10;Sonstiges;10;4;8,13;32,52;32,52
+983;GRUPPENMENUE;10;Sonstiges;10;4;9,76;39,04;39,04
+983;GRUPPENMENUE;10;Sonstiges;10;4;10,05;40,2;40,2
+983;GRUPPENMENUE;10;Sonstiges;10;4;25,77;103,08;103,08
+983;GRUPPENMENUE;10;Sonstiges;10;4;24,36;97,44;97,44
+983;GRUPPENMENUE;10;Sonstiges;10;3;32,19;96,57;96,57
+983;GRUPPENMENUE;10;Sonstiges;10;3;38,43;115,29;115,29
+983;GRUPPENMENUE;10;Sonstiges;10;3;31,08;93,24;93,24
+984;KUCHENTHEKE;10;Sonstiges;10;15;5,97;89,55;89,55
+984;KUCHENTHEKE;10;Sonstiges;10;15;4,61;69,15;69,15
+984;KUCHENTHEKE;10;Sonstiges;10;15;4,35;65,25;65,25
+984;KUCHENTHEKE;10;Sonstiges;10;14;1,89;26,46;26,46
+984;KUCHENTHEKE;10;Sonstiges;10;14;8,05;112,7;112,7
+984;KUCHENTHEKE;10;Sonstiges;10;14;2,07;28,98;28,98
+984;KUCHENTHEKE;10;Sonstiges;10;13;7,06;91,78;91,78
+984;KUCHENTHEKE;10;Sonstiges;10;13;2,28;29,64;29,64
+984;KUCHENTHEKE;10;Sonstiges;10;13;8,59;111,67;111,67
+984;KUCHENTHEKE;10;Sonstiges;10;12;5,15;61,8;61,8
+984;KUCHENTHEKE;10;Sonstiges;10;12;3,35;40,2;40,2
+984;KUCHENTHEKE;10;Sonstiges;10;11;1,65;18,15;18,15
+984;KUCHENTHEKE;10;Sonstiges;10;11;16,29;179,19;179,19
+984;KUCHENTHEKE;10;Sonstiges;10;10;3,83;38,3;38,3
+984;KUCHENTHEKE;10;Sonstiges;10;10;9,83;98,3;98,3
+984;KUCHENTHEKE;10;Sonstiges;10;10;5,69;56,9;56,9
+984;KUCHENTHEKE;10;Sonstiges;10;10;2,12;21,2;21,2
+984;KUCHENTHEKE;10;Sonstiges;10;10;1,43;14,3;14,3
+984;KUCHENTHEKE;10;Sonstiges;10;9;5,29;47,61;47,61
+984;KUCHENTHEKE;10;Sonstiges;10;9;7,04;63,36;63,36
+984;KUCHENTHEKE;10;Sonstiges;10;9;2,48;22,32;22,32
+984;KUCHENTHEKE;10;Sonstiges;10;8;4,74;37,92;37,92
+984;KUCHENTHEKE;10;Sonstiges;10;8;12,45;99,6;99,6
+984;KUCHENTHEKE;10;Sonstiges;10;8;4,55;36,4;36,4
+984;KUCHENTHEKE;10;Sonstiges;10;8;8,05;64,4;64,4
+984;KUCHENTHEKE;10;Sonstiges;10;6;2,1;12,6;12,6
+984;KUCHENTHEKE;10;Sonstiges;10;6;3,09;18,54;18,54
+984;KUCHENTHEKE;10;Sonstiges;10;6;2,03;12,18;12,18
+984;KUCHENTHEKE;10;Sonstiges;10;5;4,09;20,45;20,45
+984;KUCHENTHEKE;10;Sonstiges;10;5;4,65;23,25;23,25
+985;DIVERSES;10;Sonstiges;20;11;11,84;130,24;130,24
+985;DIVERSES;10;Sonstiges;20;11;7,38;81,18;81,18
+985;DIVERSES;10;Sonstiges;20;11;9,4;103,4;103,4
+985;DIVERSES;10;Sonstiges;20;10;9,82;98,2;98,2
+985;DIVERSES;10;Sonstiges;20;9;4,15;37,35;37,35
+985;DIVERSES;10;Sonstiges;20;9;4,65;41,85;41,85
+985;DIVERSES;10;Sonstiges;20;9;8,19;73,71;73,71
+985;DIVERSES;10;Sonstiges;20;9;14,26;128,34;128,34
+985;DIVERSES;10;Sonstiges;20;8;11,3;90,4;90,4
+985;DIVERSES;10;Sonstiges;20;8;16,28;130,24;130,24
+985;DIVERSES;10;Sonstiges;20;8;7,99;63,92;63,92
+985;DIVERSES;10;Sonstiges;20;7;8,25;57,75;57,75
+985;DIVERSES;10;Sonstiges;20;7;8,53;59,71;59,71
+985;DIVERSES;10;Sonstiges;20;7;5,42;37,94;37,94
+985;DIVERSES;10;Sonstiges;20;7;12,49;87,43;87,43
+985;DIVERSES;10;Sonstiges;20;7;17,17;120,19;120,19
+985;DIVERSES;10;Sonstiges;20;6;6,44;38,64;38,64
+985;DIVERSES;10;Sonstiges;20;6;15,61;93,66;93,66
+985;DIVERSES;10;Sonstiges;20;6;4,36;26,16;26,16
+985;DIVERSES;10;Sonstiges;20;6;7,46;44,76;44,76
+985;DIVERSES;10;Sonstiges;20;6;20,46;122,76;122,76
+985;DIVERSES;10;Sonstiges;20;6;24,04;144,24;144,24
+985;DIVERSES;10;Sonstiges;20;5;7,04;35,2;35,2
+985;DIVERSES;10;Sonstiges;20;5;16,66;83,3;83,3
+985;DIVERSES;10;Sonstiges;20;5;8,8;44;44
+985;DIVERSES;10;Sonstiges;20;5;5,58;27,9;27,9
+985;DIVERSES;10;Sonstiges;20;5;6,49;32,45;32,45
+985;DIVERSES;10;Sonstiges;20;5;19,08;95,4;95,4
+985;DIVERSES;10;Sonstiges;20;4;6,62;26,48;26,48
+986;GUTSCHEIN;10;Sonstiges;0;6;101,19;607,14;607,14
+986;GUTSCHEIN;10;Sonstiges;0;5;34,27;171,35;171,35
+986;GUTSCHEIN;10;Sonstiges;0;5;94,4;472;472
+986;GUTSCHEIN;10;Sonstiges;0;5;90,56;452,8;452,8
+986;GUTSCHEIN;10;Sonstiges;0;5;95,91;479,55;479,55
+986;GUTSCHEIN;10;Sonstiges;0;5;48,67;243,35;243,35
+986;GUTSCHEIN;10;Sonstiges;0;4;81,39;325,56;325,56
+986;GUTSCHEIN;10;Sonstiges;0;4;19,67;78,68;78,68
+986;GUTSCHEIN;10;Sonstiges;0;3;29,65;88,95;88,95
+986;GUTSCHEIN;10;Sonstiges;0;3;21,35;64,05;64,05
+986;GUTSCHEIN;10;Sonstiges;0;3;47,96;143,88;143,88
+986;GUTSCHEIN;10;Sonstiges;0;3;29,06;87,18;87,18
+986;GUTSCHEIN;10;Sonstiges;0;3;53,47;160,41;160,41
+986;GUTSCHEIN;10;Sonstiges;0;3;75,18;225,54;225,54
+986;GUTSCHEIN;10;Sonstiges;0;2;32,1;64,2;64,2
