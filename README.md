@@ -53,6 +53,11 @@ Put one CSV export per year into `app/data`, or point the environment variable
 decimal comma, latin1) is the one written by `tools/erzeuge_demodaten.R`; the
 reading code is in `app/logic/vk_data.R`.
 
+## Public demo
+
+`VK_DEMO_OPEN=true` skips the login. It is meant only for the demo with
+synthetic data; do not set it when the app shows real data.
+
 ## Tests
 
 ```r

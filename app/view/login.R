@@ -36,6 +36,11 @@ ui <- function(id) {
 #' @export
 server <- function(id) {
   shiny$moduleServer(id, function(input, output, session) {
+    # Oeffentliche Demo mit synthetischen Daten: VK_DEMO_OPEN=true ueberspringt
+    # die Anmeldung. Fuer echte Daten nie setzen.
+    if (tolower(Sys.getenv("VK_DEMO_OPEN", "false")) == "true") {
+      return(shiny$reactiveVal(TRUE))
+    }
     angemeldet <- shiny$reactiveVal(FALSE)
     meldung <- shiny$reactiveVal(NULL)
 
